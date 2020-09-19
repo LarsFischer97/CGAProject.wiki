@@ -11,3 +11,15 @@ Es stellt sich folgendes heraus:
 Fazit:
 
 Weder den Aufwand Wert noch bringt es spielerisch einen Vorteil. Verwurf der Idee, Rückbau der Spielwelt.
+
+## Das Auto und die Textur
+Nach immer und immer wieder nachgucken, und etlichen Stunden rumgesuche, ist mir endlich ein halber Erfolg gelungen. Ich konnt ein simples Objekt mit Texture laden, jedoch blieb es zunächst das einzige. Der OBJ Loader, den ich nutze kann wohl keine MTL Datein lesen, wenn dort auf keine Texture sondern nur auf Farbwerte verwiesen ist. Also habe ich nun das Internet nach passenden OBJ + MTL Modell Kombinationen abgesucht ohne Erfolg. Schließlich habe ich händisch die MTL Datei meines Cars verändert und auf Texture JPGs verwiesen. Leider ist hier sehr viel Zeit verloren gegangen.
+
+## Lichter
+Bis jetzt ist es mir nicht gelungen in Tests mehrere Lichter hinzuzufügen, ich arbeite weiter an dem Problem.
+
+## Selbst erstellte OBJs
+Nach den ersten nicht geglückten Versuchen eigene OBJs korrekt zu importieren ist mir wieder das Triangulieren eingefallen, welches schon beim Modelieren beachtet werden muss. Meine dafür verwendete Software hat zum Glück einen Modifier dafür.
+
+## Texturen
+Die Texturen laden zwar, scheinen aber sich komisch an den selbst erstellten OBJs entlang zu Strecken
